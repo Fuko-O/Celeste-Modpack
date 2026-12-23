@@ -1,0 +1,13 @@
+name = "Céleste"
+author = "Archipel céleste"
+version = "0.1.0+ef28293"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8559868b2d81a150b58a015e8dbe6b844f93fd4ac8a81a51e127dfc27627bec5"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"
